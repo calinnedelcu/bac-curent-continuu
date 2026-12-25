@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /progres
+Disallow: /cont
+
+Sitemap: https://calinnedelcu.github.io/bac-curent-continuu/sitemap.xml
